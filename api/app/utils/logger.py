@@ -33,7 +33,7 @@ import os
 
 progname = "QumuloPlugin"
 progdesc = "QumuloPlugin - manage all plugins"
-progvers = "7.5.3"
+progvers = "7.5.4"
 
 
 class Logger(object):
